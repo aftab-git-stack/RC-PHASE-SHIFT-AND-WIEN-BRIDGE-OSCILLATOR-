@@ -83,7 +83,8 @@ PROCEDURE:
 3.	Measure the output wave frequency and amplitude
 
 ## PRACTICAL GRAPH
-<img width="1082" height="1502" alt="image" src="https://github.com/user-attachments/assets/1cd08a68-609d-465c-ad72-34083807bcda" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/d2678c24-dcda-49bf-9ebb-bdc7b8815cd3" />
+
 **SIMULATED OUTPUT**
 <img width="1911" height="878" alt="Screenshot 2026-11-03 192544" src="https://github.com/user-attachments/assets/f3fd7be4-f610-428e-be62-3b27ac65cd17" />
 
